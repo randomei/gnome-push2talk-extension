@@ -1,0 +1,10 @@
+{
+  "name": "Push2Talk",
+  "description": "Quick settings pill to toggle push2talk background service.",
+  "uuid": "push2talk@randomei.example.com",
+  "shell-version": [
+    "50"
+  ],
+  "url": "",
+  "version": 1
+}
