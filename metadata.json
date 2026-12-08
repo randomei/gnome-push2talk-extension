@@ -2,6 +2,7 @@
   "name": "Push2Talk",
   "description": "Quick settings pill to toggle push2talk background service.",
   "uuid": "push2talk@randomei.example.com",
+  "gettext-domain": "push2talk@randomei.example.com",
   "shell-version": [
     "50",
     "51"

@@ -7,11 +7,22 @@ This GNOME Shell 50 and 51 extension adds a Quick Settings toggle for the [upstr
 From this directory, package and install the extension with `gnome-extensions`.
 
 ```sh
-gnome-extensions pack --extra-source=binary.js --extra-source=installer.js
+gnome-extensions pack --podir=po --extra-source=binary.js --extra-source=inputAccess.js --extra-source=installer.js
 gnome-extensions install push2talk@randomei.example.com.shell-extension.zip
 ```
 
 Enable Push2Talk in the Extensions app. If it does not appear after installation, log out and back in.
+
+Push2Talk follows the GNOME display language. The interface is available in English, Simplified Chinese, Hindi, Spanish, Arabic, French, Bengali, and Russian. To use the translations when running the extension directly from this directory, compile the catalogs with GNU gettext.
+
+```sh
+for catalog in po/*.po; do
+    language=${catalog##*/}
+    language=${language%.po}
+    mkdir -p "locale/$language/LC_MESSAGES"
+    msgfmt --check -o "locale/$language/LC_MESSAGES/push2talk@randomei.example.com.mo" "$catalog"
+done
+```
 
 ## Install or update the helper
 
@@ -23,4 +34,12 @@ To update, open preferences and choose **Check for Updates**, then **Install Upd
 
 The executable path is `$XDG_DATA_HOME/push2talk@randomei.example.com/bin/push2talk`. The default is `~/.local/share/push2talk@randomei.example.com/bin/push2talk`. This path points to a versioned executable in the same directory. The installer checks the downloaded size and GitHub's SHA-256 digest when available, then switches the executable path to the completed download. The data directory is per user and survives extension upgrades.
 
-The helper may need access to input devices on your distribution. See the [upstream prerequisites](https://github.com/cyrinux/push2talk#%EF%B8%8F-prerequisites) if the helper cannot read the hotkey.
+## Keyboard access
+
+Open **Keyboard Input** in Push2Talk preferences to check whether the current session is in the `input` or `plugdev` group. If your account already has the membership, log out and back in to apply it. If both groups are missing, preferences shows setup steps for your distribution.
+
+If the hotkey fails, use `ls -l /dev/input/event*` to check which group can read your keyboard device. Most distributions use `input`, and some configurations use `plugdev`. Membership can give programs running as your user access to raw keyboard events. See the [upstream prerequisites](https://github.com/cyrinux/push2talk#%EF%B8%8F-prerequisites) and [Fedora Atomic group troubleshooting](https://github.com/fedora-silverblue/silverblue-docs/blob/master/modules/ROOT/pages/troubleshooting.adoc#unable-to-add-user-to-group) if needed.
+
+## Easy Effects
+
+The upstream Push2Talk helper skips Easy Effects virtual sources. Keep your hardware microphone as the system default for Easy Effects. In apps that should receive the processed microphone signal, select **Easy Effects Source**. [Push2Talk behavior](https://github.com/cyrinux/push2talk#readme) · [Easy Effects setup](https://github.com/wwmm/easyeffects#warning)

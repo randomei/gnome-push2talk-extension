@@ -1,0 +1,162 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Push2Talk\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: Codex\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Push to Talk"
+msgstr "按键通话"
+
+msgid "Push2Talk is not installed"
+msgstr "尚未安装 Push2Talk"
+
+msgid "Install the helper in Push2Talk preferences."
+msgstr "请在 Push2Talk 首选项中安装辅助程序。"
+
+msgid "Open Preferences"
+msgstr "打开首选项"
+
+msgid "Helper"
+msgstr "辅助程序"
+
+msgid "Push2Talk binary"
+msgstr "Push2Talk 可执行文件"
+
+msgid "Keyboard Input"
+msgstr "键盘访问"
+
+msgid "Input group membership"
+msgstr "输入设备组成员身份"
+
+msgid "Checking group membership…"
+msgstr "正在检查组成员身份…"
+
+msgid "Audio"
+msgstr "音频"
+
+msgid "Push2Talk skips the Easy Effects virtual source. Keep your hardware microphone as the system default and select Easy Effects Source in apps that need processed audio."
+msgstr "Push2Talk 会跳过 Easy Effects 虚拟音源。请将实体麦克风保留为系统默认输入，并在需要处理后音频的应用中选择 Easy Effects Source。"
+
+msgid "Your account belongs to neither the input nor the plugdev group."
+msgstr "您的账户既不属于 input 组，也不属于 plugdev 组。"
+
+msgid "If Push2Talk cannot read your hotkey, check which group can read your keyboard device. Use plugdev in place of input if your device is configured for plugdev."
+msgstr "如果 Push2Talk 无法检测到快捷键，请检查哪个组拥有键盘设备的读取权限。如果设备配置为由 plugdev 组访问，请用 plugdev 替换 input。"
+
+msgid "Log out and back in after changing your group membership."
+msgstr "更改组成员身份后，请注销并重新登录。"
+
+#, javascript-format
+msgid "Active input groups (%s)"
+msgstr "当前会话的输入设备组（%s）"
+
+#, javascript-format
+msgid "Your account is already in %s. Log out and back in to apply the membership."
+msgstr "您的账户已加入 %s。请注销并重新登录以应用组成员身份。"
+
+msgid "Could not check your groups. Run id -Gn in a terminal to check them."
+msgstr "无法检查您的用户组。请在终端运行 id -Gn 查看。"
+
+msgid "Not installed"
+msgstr "未安装"
+
+#, javascript-format
+msgid "Version %s installed"
+msgstr "已安装版本 %s"
+
+msgid "Installed (version unknown)"
+msgstr "已安装（版本未知）"
+
+msgid "Install Update"
+msgstr "安装更新"
+
+msgid "Check for Updates"
+msgstr "检查更新"
+
+msgid "Install"
+msgstr "安装"
+
+msgid "Checking GitHub for the latest release…"
+msgstr "正在 GitHub 上检查最新版本…"
+
+msgid "You have the latest release."
+msgstr "您已安装最新版本。"
+
+#, javascript-format
+msgid "Version %s is available."
+msgstr "版本 %s 已发布。"
+
+msgid "Do you trust this GitHub repository?"
+msgstr "您信任此 GitHub 仓库吗？"
+
+#, javascript-format
+msgid "Only install this binary if you trust <a href=\"%s\">cyrinux/push2talk</a> and its maintainers. The binary will run with your user permissions."
+msgstr "只有在信任 <a href=\"%s\">cyrinux/push2talk</a> 及其维护者时，才应安装此可执行文件。程序将以您的用户权限运行。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Trust and Install"
+msgstr "信任并安装"
+
+#, javascript-format
+msgid "Downloading version %s…"
+msgstr "正在下载版本 %s…"
+
+msgid "Turn Push2Talk on in Quick Settings to use this build."
+msgstr "在快捷设置中打开 Push2Talk 即可使用此版本。"
+
+msgid "this distribution"
+msgstr "此发行版"
+
+msgid "In your NixOS configuration, add “input” to your user’s extraGroups and preserve the existing groups. Then run the following command."
+msgstr "在 NixOS 配置中，将“input”添加到您账户的 extraGroups 中，并保留现有组。然后运行以下命令。"
+
+#, javascript-format
+msgid "On %s, run this command from a root shell."
+msgstr "在 %s 上，请在 root Shell 中运行此命令。"
+
+#, javascript-format
+msgid "Run this command on %s."
+msgstr "在 %s 上运行此命令。"
+
+#, javascript-format
+msgid "On %s, check which group owns your keyboard device."
+msgstr "在 %s 上，查看您的键盘设备属于哪个组。"
+
+msgid "Use your distribution’s user management tools to add your account to the group with read access."
+msgstr "使用发行版的用户管理工具，将您的账户加入具有读取权限的组。"
+
+#, javascript-format
+msgid "GitHub returned HTTP %d."
+msgstr "GitHub 返回了 HTTP %d。"
+
+msgid "Could not determine the system architecture."
+msgstr "无法确定系统架构。"
+
+#, javascript-format
+msgid "Upstream does not provide a Linux build for %s."
+msgstr "上游未提供适用于 %s 架构的 Linux 构建。"
+
+msgid "GitHub returned an invalid release version."
+msgstr "GitHub 返回了无效的版本号。"
+
+#, javascript-format
+msgid "Release %s has no usable build for %s."
+msgstr "版本 %s 没有适用于 %s 的可用构建。"
+
+msgid "The downloaded binary size does not match the release metadata."
+msgstr "下载的可执行文件大小与版本元数据不符。"
+
+msgid "The downloaded binary failed SHA-256 verification."
+msgstr "下载的可执行文件未通过 SHA-256 校验。"
+
+#, javascript-format
+msgid "Could not create the installation directory %s."
+msgstr "无法创建安装目录 %s。"

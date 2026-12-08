@@ -12,7 +12,7 @@ const Push2TalkToggle = GObject.registerClass(
     class Push2TalkToggle extends QuickToggle {
         _init(extension) {
             super._init({
-                title: 'Push to Talk',
+                title: extension.gettext('Push to Talk'),
                 iconName: 'audio-input-microphone-symbolic',
                 toggleMode: true,
             });
@@ -123,14 +123,14 @@ export default class Push2TalkExtension extends Extension {
         const source = MessageTray.getSystemSource();
         const notification = new MessageTray.Notification({
             source,
-            title: 'Push2Talk is not installed',
-            body: 'Install the helper in Push2Talk preferences.',
+            title: this.gettext('Push2Talk is not installed'),
+            body: this.gettext('Install the helper in Push2Talk preferences.'),
         });
         this._missingBinaryNotification = notification;
         notification.connect('destroy', () => {
             this._missingBinaryNotification = null;
         });
-        notification.addAction('Open Preferences', () => this.openPreferences());
+        notification.addAction(this.gettext('Open Preferences'), () => this.openPreferences());
         source.addNotification(notification);
     }
 }

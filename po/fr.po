@@ -1,0 +1,162 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Push2Talk\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: Codex\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Push to Talk"
+msgstr "Appuyer pour parler"
+
+msgid "Push2Talk is not installed"
+msgstr "Push2Talk n’est pas installé"
+
+msgid "Install the helper in Push2Talk preferences."
+msgstr "Installez le composant auxiliaire dans les préférences de Push2Talk."
+
+msgid "Open Preferences"
+msgstr "Ouvrir les préférences"
+
+msgid "Helper"
+msgstr "Composant auxiliaire"
+
+msgid "Push2Talk binary"
+msgstr "Exécutable Push2Talk"
+
+msgid "Keyboard Input"
+msgstr "Accès au clavier"
+
+msgid "Input group membership"
+msgstr "Appartenance aux groupes d’accès"
+
+msgid "Checking group membership…"
+msgstr "Vérification de l’appartenance aux groupes…"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Push2Talk skips the Easy Effects virtual source. Keep your hardware microphone as the system default and select Easy Effects Source in apps that need processed audio."
+msgstr "Push2Talk ignore la source virtuelle d’Easy Effects. Gardez votre micro physique comme périphérique par défaut du système et sélectionnez Easy Effects Source dans les applications qui doivent recevoir le son traité."
+
+msgid "Your account belongs to neither the input nor the plugdev group."
+msgstr "Votre compte n’appartient ni au groupe input ni au groupe plugdev."
+
+msgid "If Push2Talk cannot read your hotkey, check which group can read your keyboard device. Use plugdev in place of input if your device is configured for plugdev."
+msgstr "Si Push2Talk ne détecte pas votre raccourci, vérifiez quel groupe a accès en lecture au clavier. Utilisez plugdev à la place de input si votre périphérique est configuré pour ce groupe."
+
+msgid "Log out and back in after changing your group membership."
+msgstr "Fermez et rouvrez votre session après avoir modifié vos groupes."
+
+#, javascript-format
+msgid "Active input groups (%s)"
+msgstr "Groupes d’accès actifs (%s)"
+
+#, javascript-format
+msgid "Your account is already in %s. Log out and back in to apply the membership."
+msgstr "Votre compte appartient déjà à %s. Fermez et rouvrez votre session pour appliquer ce changement."
+
+msgid "Could not check your groups. Run id -Gn in a terminal to check them."
+msgstr "Impossible de vérifier vos groupes. Exécutez id -Gn dans un terminal pour les consulter."
+
+msgid "Not installed"
+msgstr "Non installé"
+
+#, javascript-format
+msgid "Version %s installed"
+msgstr "Version %s installée"
+
+msgid "Installed (version unknown)"
+msgstr "Installé (version inconnue)"
+
+msgid "Install Update"
+msgstr "Installer la mise à jour"
+
+msgid "Check for Updates"
+msgstr "Rechercher les mises à jour"
+
+msgid "Install"
+msgstr "Installer"
+
+msgid "Checking GitHub for the latest release…"
+msgstr "Recherche de la dernière version sur GitHub…"
+
+msgid "You have the latest release."
+msgstr "Vous avez la dernière version."
+
+#, javascript-format
+msgid "Version %s is available."
+msgstr "La version %s est disponible."
+
+msgid "Do you trust this GitHub repository?"
+msgstr "Faites-vous confiance à ce dépôt GitHub ?"
+
+#, javascript-format
+msgid "Only install this binary if you trust <a href=\"%s\">cyrinux/push2talk</a> and its maintainers. The binary will run with your user permissions."
+msgstr "Installez cet exécutable uniquement si vous faites confiance à <a href=\"%s\">cyrinux/push2talk</a> et aux personnes qui le maintiennent. Il s’exécutera avec les droits de votre compte."
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Trust and Install"
+msgstr "Faire confiance et installer"
+
+#, javascript-format
+msgid "Downloading version %s…"
+msgstr "Téléchargement de la version %s…"
+
+msgid "Turn Push2Talk on in Quick Settings to use this build."
+msgstr "Activez Push2Talk dans les réglages rapides pour utiliser cette version."
+
+msgid "this distribution"
+msgstr "cette distribution"
+
+msgid "In your NixOS configuration, add “input” to your user’s extraGroups and preserve the existing groups. Then run the following command."
+msgstr "Dans votre configuration NixOS, ajoutez « input » à extraGroups pour votre compte en conservant les groupes existants. Exécutez ensuite la commande suivante."
+
+#, javascript-format
+msgid "On %s, run this command from a root shell."
+msgstr "Sur %s, exécutez cette commande depuis un terminal en tant que root."
+
+#, javascript-format
+msgid "Run this command on %s."
+msgstr "Exécutez cette commande sur %s."
+
+#, javascript-format
+msgid "On %s, check which group owns your keyboard device."
+msgstr "Sur %s, vérifiez à quel groupe appartient le périphérique clavier."
+
+msgid "Use your distribution’s user management tools to add your account to the group with read access."
+msgstr "Utilisez les outils de gestion des utilisateurs de votre distribution pour ajouter votre compte au groupe qui dispose de l’accès en lecture."
+
+#, javascript-format
+msgid "GitHub returned HTTP %d."
+msgstr "GitHub a renvoyé le code HTTP %d."
+
+msgid "Could not determine the system architecture."
+msgstr "Impossible de déterminer l’architecture du système."
+
+#, javascript-format
+msgid "Upstream does not provide a Linux build for %s."
+msgstr "Le projet d’origine ne fournit pas de version Linux pour %s."
+
+msgid "GitHub returned an invalid release version."
+msgstr "GitHub a renvoyé un numéro de version non valide."
+
+#, javascript-format
+msgid "Release %s has no usable build for %s."
+msgstr "La version %s ne contient aucun exécutable utilisable pour %s."
+
+msgid "The downloaded binary size does not match the release metadata."
+msgstr "La taille de l’exécutable téléchargé ne correspond pas aux métadonnées de la version."
+
+msgid "The downloaded binary failed SHA-256 verification."
+msgstr "La vérification SHA-256 de l’exécutable téléchargé a échoué."
+
+#, javascript-format
+msgid "Could not create the installation directory %s."
+msgstr "Impossible de créer le répertoire d’installation %s."

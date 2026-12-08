@@ -1,0 +1,162 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Push2Talk\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: Codex\n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Push to Talk"
+msgstr "बोलने के लिए दबाएँ"
+
+msgid "Push2Talk is not installed"
+msgstr "Push2Talk इंस्टॉल नहीं है"
+
+msgid "Install the helper in Push2Talk preferences."
+msgstr "Push2Talk की सेटिंग में सहायक प्रोग्राम इंस्टॉल करें।"
+
+msgid "Open Preferences"
+msgstr "सेटिंग खोलें"
+
+msgid "Helper"
+msgstr "सहायक प्रोग्राम"
+
+msgid "Push2Talk binary"
+msgstr "Push2Talk की प्रोग्राम फ़ाइल"
+
+msgid "Keyboard Input"
+msgstr "कीबोर्ड का इस्तेमाल"
+
+msgid "Input group membership"
+msgstr "इनपुट समूहों की सदस्यता"
+
+msgid "Checking group membership…"
+msgstr "समूह की सदस्यता जाँची जा रही है…"
+
+msgid "Audio"
+msgstr "ऑडियो"
+
+msgid "Push2Talk skips the Easy Effects virtual source. Keep your hardware microphone as the system default and select Easy Effects Source in apps that need processed audio."
+msgstr "Push2Talk, Easy Effects के वर्चुअल ऑडियो स्रोत को छोड़ देता है। अपने असली माइक्रोफ़ोन को सिस्टम का डिफ़ॉल्ट इनपुट रखें और जिन ऐप में प्रोसेस किया हुआ ऑडियो चाहिए, उनमें Easy Effects Source चुनें।"
+
+msgid "Your account belongs to neither the input nor the plugdev group."
+msgstr "आपका खाता input या plugdev, किसी भी समूह का सदस्य नहीं है।"
+
+msgid "If Push2Talk cannot read your hotkey, check which group can read your keyboard device. Use plugdev in place of input if your device is configured for plugdev."
+msgstr "अगर Push2Talk आपका कीबोर्ड शॉर्टकट नहीं पहचानता, तो जाँचें कि किस समूह को कीबोर्ड डिवाइस पढ़ने की अनुमति है। अगर आपके डिवाइस में plugdev के लिए पहुँच कॉन्फ़िगर है, तो input की जगह plugdev का इस्तेमाल करें।"
+
+msgid "Log out and back in after changing your group membership."
+msgstr "समूह की सदस्यता बदलने के बाद लॉग आउट करें और फिर से लॉग इन करें।"
+
+#, javascript-format
+msgid "Active input groups (%s)"
+msgstr "सक्रिय इनपुट समूह (%s)"
+
+#, javascript-format
+msgid "Your account is already in %s. Log out and back in to apply the membership."
+msgstr "आपका खाता पहले से %s में शामिल है। सदस्यता लागू करने के लिए लॉग आउट करें और फिर से लॉग इन करें।"
+
+msgid "Could not check your groups. Run id -Gn in a terminal to check them."
+msgstr "आपके समूहों की जाँच नहीं हो सकी। उन्हें देखने के लिए टर्मिनल में id -Gn चलाएँ।"
+
+msgid "Not installed"
+msgstr "इंस्टॉल नहीं है"
+
+#, javascript-format
+msgid "Version %s installed"
+msgstr "संस्करण %s इंस्टॉल है"
+
+msgid "Installed (version unknown)"
+msgstr "इंस्टॉल है (संस्करण अज्ञात)"
+
+msgid "Install Update"
+msgstr "अपडेट इंस्टॉल करें"
+
+msgid "Check for Updates"
+msgstr "अपडेट जाँचें"
+
+msgid "Install"
+msgstr "इंस्टॉल करें"
+
+msgid "Checking GitHub for the latest release…"
+msgstr "सबसे नया संस्करण GitHub पर खोजा जा रहा है…"
+
+msgid "You have the latest release."
+msgstr "आपके पास सबसे नया संस्करण है।"
+
+#, javascript-format
+msgid "Version %s is available."
+msgstr "संस्करण %s उपलब्ध है।"
+
+msgid "Do you trust this GitHub repository?"
+msgstr "क्या आपको इस GitHub रिपॉज़िटरी पर भरोसा है?"
+
+#, javascript-format
+msgid "Only install this binary if you trust <a href=\"%s\">cyrinux/push2talk</a> and its maintainers. The binary will run with your user permissions."
+msgstr "इस प्रोग्राम फ़ाइल को तभी इंस्टॉल करें जब आपको <a href=\"%s\">cyrinux/push2talk</a> और उसके रखरखावकर्ताओं पर भरोसा हो। यह प्रोग्राम आपके खाते की अनुमतियों के साथ चलेगा।"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Trust and Install"
+msgstr "भरोसा करें और इंस्टॉल करें"
+
+#, javascript-format
+msgid "Downloading version %s…"
+msgstr "संस्करण %s डाउनलोड हो रहा है…"
+
+msgid "Turn Push2Talk on in Quick Settings to use this build."
+msgstr "इस संस्करण का इस्तेमाल करने के लिए त्वरित सेटिंग में Push2Talk चालू करें।"
+
+msgid "this distribution"
+msgstr "यह वितरण"
+
+msgid "In your NixOS configuration, add “input” to your user’s extraGroups and preserve the existing groups. Then run the following command."
+msgstr "अपने NixOS कॉन्फ़िगरेशन में खाते के extraGroups में “input” जोड़ें और मौजूदा समूह बनाए रखें। फिर नीचे दिया गया कमांड चलाएँ।"
+
+#, javascript-format
+msgid "On %s, run this command from a root shell."
+msgstr "%s पर यह कमांड root शेल से चलाएँ।"
+
+#, javascript-format
+msgid "Run this command on %s."
+msgstr "%s पर यह कमांड चलाएँ।"
+
+#, javascript-format
+msgid "On %s, check which group owns your keyboard device."
+msgstr "%s पर जाँचें कि आपका कीबोर्ड डिवाइस किस समूह के स्वामित्व में है।"
+
+msgid "Use your distribution’s user management tools to add your account to the group with read access."
+msgstr "अपने वितरण के उपयोगकर्ता प्रबंधन टूल से खाते को उस समूह में जोड़ें जिसके पास पढ़ने की अनुमति है।"
+
+#, javascript-format
+msgid "GitHub returned HTTP %d."
+msgstr "GitHub से HTTP %d मिला।"
+
+msgid "Could not determine the system architecture."
+msgstr "सिस्टम के आर्किटेक्चर का पता नहीं चल सका।"
+
+#, javascript-format
+msgid "Upstream does not provide a Linux build for %s."
+msgstr "मूल प्रोजेक्ट %s के लिए Linux बिल्ड नहीं देता।"
+
+msgid "GitHub returned an invalid release version."
+msgstr "GitHub ने अमान्य रिलीज़ संस्करण लौटाया।"
+
+#, javascript-format
+msgid "Release %s has no usable build for %s."
+msgstr "रिलीज़ %s में %s के लिए इस्तेमाल करने योग्य बिल्ड नहीं है।"
+
+msgid "The downloaded binary size does not match the release metadata."
+msgstr "डाउनलोड की गई प्रोग्राम फ़ाइल का आकार रिलीज़ की जानकारी से मेल नहीं खाता।"
+
+msgid "The downloaded binary failed SHA-256 verification."
+msgstr "डाउनलोड की गई प्रोग्राम फ़ाइल का SHA-256 सत्यापन विफल रहा।"
+
+#, javascript-format
+msgid "Could not create the installation directory %s."
+msgstr "इंस्टॉलेशन फ़ोल्डर %s नहीं बनाया जा सका।"

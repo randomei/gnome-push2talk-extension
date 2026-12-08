@@ -1,10 +1,12 @@
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import Soup from 'gi://Soup?version=3.0';
+import { domain } from 'gettext';
 
 import { isExecutable } from './binary.js';
 
 const repository = 'cyrinux/push2talk';
+const {gettext: _} = domain('push2talk@randomei.example.com');
 export const REPOSITORY_URL = `https://github.com/${repository}`;
 const versionPattern = /^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/;
 const assetNames = new Map([
@@ -23,7 +25,7 @@ async function fetchGitHub(url, accept, cancellable) {
     const bytes = await session.send_and_read_async(message, GLib.PRIORITY_DEFAULT, cancellable);
     const status = message.get_status();
     if (status !== Soup.Status.OK)
-        throw new Error(`GitHub returned HTTP ${status}.`);
+        throw new Error(_('GitHub returned HTTP %d.').format(status));
 
     return bytes;
 }
@@ -32,23 +34,23 @@ export async function getLatestRelease(cancellable) {
     const uname = Gio.Subprocess.new(['uname', '-m'], Gio.SubprocessFlags.STDOUT_PIPE);
     const [stdout] = await uname.communicate_utf8_async(null, cancellable);
     if (!uname.get_successful())
-        throw new Error('Could not determine the system architecture.');
+        throw new Error(_('Could not determine the system architecture.'));
 
     const architecture = stdout.trim();
     const assetName = assetNames.get(architecture);
     if (!assetName)
-        throw new Error(`Upstream does not provide a Linux build for ${architecture}.`);
+        throw new Error(_('Upstream does not provide a Linux build for %s.').format(architecture));
 
     const response = await fetchGitHub(`https://api.github.com/repos/${repository}/releases/latest`,
         'application/vnd.github+json', cancellable);
     const release = JSON.parse(new TextDecoder().decode(response.get_data()));
     const version = release.tag_name;
     if (typeof version !== 'string' || !versionPattern.test(version))
-        throw new Error('GitHub returned an invalid release version.');
+        throw new Error(_('GitHub returned an invalid release version.'));
 
     const asset = release.assets?.find(candidate => candidate.name === assetName);
     if (!asset || !Number.isSafeInteger(asset.size) || asset.size <= 0)
-        throw new Error(`Release ${version} has no usable build for ${architecture}.`);
+        throw new Error(_('Release %s has no usable build for %s.').format(version, architecture));
 
     return {
         version,
@@ -71,18 +73,18 @@ export function getInstalledVersion(path) {
 export async function installRelease(path, release, cancellable) {
     const bytes = await fetchGitHub(release.url, 'application/octet-stream', cancellable);
     if (bytes.get_size() !== release.size)
-        throw new Error('The downloaded binary size does not match the release metadata.');
+        throw new Error(_('The downloaded binary size does not match the release metadata.'));
 
     if (release.digest) {
         const hash = GLib.compute_checksum_for_bytes(GLib.ChecksumType.SHA256, bytes);
         if (release.digest !== `sha256:${hash}`)
-            throw new Error('The downloaded binary failed SHA-256 verification.');
+            throw new Error(_('The downloaded binary failed SHA-256 verification.'));
     }
 
     const destination = Gio.File.new_for_path(path);
     const directory = destination.get_parent();
     if (GLib.mkdir_with_parents(directory.get_path(), 0o700) !== 0)
-        throw new Error(`Could not create the installation directory ${directory.get_path()}.`);
+        throw new Error(_('Could not create the installation directory %s.').format(directory.get_path()));
 
     const binary = directory.get_child(`push2talk-${release.version}`);
     const id = GLib.uuid_string_random();

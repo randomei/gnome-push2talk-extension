@@ -1,0 +1,163 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Push2Talk\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: Codex\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : "
+"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Push to Talk"
+msgstr "Режим рации"
+
+msgid "Push2Talk is not installed"
+msgstr "Компонент Push2Talk не установлен"
+
+msgid "Install the helper in Push2Talk preferences."
+msgstr "Установите компонент в настройках Push2Talk."
+
+msgid "Open Preferences"
+msgstr "Открыть настройки"
+
+msgid "Helper"
+msgstr "Установка"
+
+msgid "Push2Talk binary"
+msgstr "Компонент Push2Talk"
+
+msgid "Keyboard Input"
+msgstr "Доступ к клавиатуре"
+
+msgid "Input group membership"
+msgstr "Группы доступа"
+
+msgid "Checking group membership…"
+msgstr "Проверяем членство в группах…"
+
+msgid "Audio"
+msgstr "Звук"
+
+msgid "Push2Talk skips the Easy Effects virtual source. Keep your hardware microphone as the system default and select Easy Effects Source in apps that need processed audio."
+msgstr "Push2Talk пропускает виртуальный источник Easy Effects. В системе оставьте физический микрофон устройством по умолчанию, а в приложениях, которым нужен обработанный звук, выберите Easy Effects Source."
+
+msgid "Your account belongs to neither the input nor the plugdev group."
+msgstr "Ваша учётная запись не входит ни в input, ни в plugdev."
+
+msgid "If Push2Talk cannot read your hotkey, check which group can read your keyboard device. Use plugdev in place of input if your device is configured for plugdev."
+msgstr "Если Push2Talk не реагирует на горячую клавишу, проверьте, какая группа может читать события клавиатуры. Если доступ предоставлен группе plugdev, укажите её вместо input."
+
+msgid "Log out and back in after changing your group membership."
+msgstr "После изменения членства в группах выйдите из сеанса и войдите снова."
+
+#, javascript-format
+msgid "Active input groups (%s)"
+msgstr "Группы, активные в этом сеансе (%s)"
+
+#, javascript-format
+msgid "Your account is already in %s. Log out and back in to apply the membership."
+msgstr "Учётная запись уже добавлена в %s. Выйдите из сеанса и войдите снова, чтобы применить изменения."
+
+msgid "Could not check your groups. Run id -Gn in a terminal to check them."
+msgstr "Не удалось проверить членство в группах. Выполните id -Gn в терминале."
+
+msgid "Not installed"
+msgstr "Не установлен"
+
+#, javascript-format
+msgid "Version %s installed"
+msgstr "Установлена версия %s"
+
+msgid "Installed (version unknown)"
+msgstr "Установлен (версия неизвестна)"
+
+msgid "Install Update"
+msgstr "Установить обновление"
+
+msgid "Check for Updates"
+msgstr "Проверить обновления"
+
+msgid "Install"
+msgstr "Установить"
+
+msgid "Checking GitHub for the latest release…"
+msgstr "Проверяем, есть ли новая версия на GitHub…"
+
+msgid "You have the latest release."
+msgstr "У вас уже установлена последняя версия."
+
+#, javascript-format
+msgid "Version %s is available."
+msgstr "Доступна версия %s."
+
+msgid "Do you trust this GitHub repository?"
+msgstr "Вы доверяете этому репозиторию на GitHub?"
+
+#, javascript-format
+msgid "Only install this binary if you trust <a href=\"%s\">cyrinux/push2talk</a> and its maintainers. The binary will run with your user permissions."
+msgstr "Устанавливайте компонент, только если доверяете репозиторию <a href=\"%s\">cyrinux/push2talk</a> и его разработчикам. Компонент будет запускаться с правами вашей учётной записи."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Trust and Install"
+msgstr "Доверять и установить"
+
+#, javascript-format
+msgid "Downloading version %s…"
+msgstr "Загружаем версию %s…"
+
+msgid "Turn Push2Talk on in Quick Settings to use this build."
+msgstr "Включите режим рации в быстрых настройках, чтобы использовать эту версию."
+
+msgid "this distribution"
+msgstr "вашем дистрибутиве"
+
+msgid "In your NixOS configuration, add “input” to your user’s extraGroups and preserve the existing groups. Then run the following command."
+msgstr "В конфигурации NixOS добавьте «input» в список extraGroups для вашей учётной записи, сохранив остальные группы. Затем выполните следующую команду."
+
+#, javascript-format
+msgid "On %s, run this command from a root shell."
+msgstr "В %s выполните эту команду в оболочке с правами root."
+
+#, javascript-format
+msgid "Run this command on %s."
+msgstr "В %s выполните следующую команду."
+
+#, javascript-format
+msgid "On %s, check which group owns your keyboard device."
+msgstr "В %s проверьте, какой группе принадлежит устройство клавиатуры."
+
+msgid "Use your distribution’s user management tools to add your account to the group with read access."
+msgstr "Добавьте свою учётную запись в группу с правом чтения с помощью средств управления пользователями вашего дистрибутива."
+
+#, javascript-format
+msgid "GitHub returned HTTP %d."
+msgstr "GitHub вернул код HTTP %d."
+
+msgid "Could not determine the system architecture."
+msgstr "Не удалось определить архитектуру системы."
+
+#, javascript-format
+msgid "Upstream does not provide a Linux build for %s."
+msgstr "Разработчики не предоставляют сборку для Linux на архитектуре %s."
+
+msgid "GitHub returned an invalid release version."
+msgstr "GitHub вернул некорректный номер версии."
+
+#, javascript-format
+msgid "Release %s has no usable build for %s."
+msgstr "Для версии %s нет подходящей сборки для %s."
+
+msgid "The downloaded binary size does not match the release metadata."
+msgstr "Размер загруженного файла не совпадает с указанным в сведениях о выпуске."
+
+msgid "The downloaded binary failed SHA-256 verification."
+msgstr "Контрольная сумма SHA-256 загруженного файла не совпадает."
+
+#, javascript-format
+msgid "Could not create the installation directory %s."
+msgstr "Не удалось создать каталог установки %s."

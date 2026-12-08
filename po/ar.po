@@ -1,0 +1,162 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Push2Talk\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: Codex\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n%100 >= 3 && n%100 <= 10 ? 3 : n%100 >= 11 && n%100 <= 99 ? 4 : 5);\n"
+
+msgid "Push to Talk"
+msgstr "اضغط للتحدث"
+
+msgid "Push2Talk is not installed"
+msgstr "Push2Talk غير مثبت"
+
+msgid "Install the helper in Push2Talk preferences."
+msgstr "ثبّت البرنامج المساعد من تفضيلات Push2Talk."
+
+msgid "Open Preferences"
+msgstr "فتح التفضيلات"
+
+msgid "Helper"
+msgstr "البرنامج المساعد"
+
+msgid "Push2Talk binary"
+msgstr "ملف Push2Talk التنفيذي"
+
+msgid "Keyboard Input"
+msgstr "الوصول إلى لوحة المفاتيح"
+
+msgid "Input group membership"
+msgstr "عضوية مجموعات الإدخال"
+
+msgid "Checking group membership…"
+msgstr "جارٍ التحقق من عضوية المجموعات…"
+
+msgid "Audio"
+msgstr "الصوت"
+
+msgid "Push2Talk skips the Easy Effects virtual source. Keep your hardware microphone as the system default and select Easy Effects Source in apps that need processed audio."
+msgstr "يتجاوز Push2Talk مصدر الصوت الافتراضي الذي ينشئه Easy Effects. أبقِ الميكروفون الفعلي جهاز الإدخال المبدئي للنظام، واختر Easy Effects Source في التطبيقات التي تحتاج إلى الصوت المعالَج."
+
+msgid "Your account belongs to neither the input nor the plugdev group."
+msgstr "حسابك ليس عضوًا في مجموعة input ولا في مجموعة plugdev."
+
+msgid "If Push2Talk cannot read your hotkey, check which group can read your keyboard device. Use plugdev in place of input if your device is configured for plugdev."
+msgstr "إذا لم يتعرّف Push2Talk على اختصار لوحة المفاتيح، فتحقّق من المجموعة التي تملك إذن قراءة جهاز لوحة المفاتيح. استخدم plugdev بدلًا من input إذا كان جهازك مهيّأً لاستخدام plugdev."
+
+msgid "Log out and back in after changing your group membership."
+msgstr "سجّل الخروج ثم ادخل مجددًا بعد تغيير عضويتك في المجموعات."
+
+#, javascript-format
+msgid "Active input groups (%s)"
+msgstr "مجموعات الإدخال النشطة (%s)"
+
+#, javascript-format
+msgid "Your account is already in %s. Log out and back in to apply the membership."
+msgstr "حسابك عضو بالفعل في %s. سجّل الخروج ثم ادخل مجددًا لتفعيل العضوية."
+
+msgid "Could not check your groups. Run id -Gn in a terminal to check them."
+msgstr "تعذّر التحقق من مجموعاتك. نفّذ الأمر id -Gn في الطرفية للاطّلاع عليها."
+
+msgid "Not installed"
+msgstr "غير مثبت"
+
+#, javascript-format
+msgid "Version %s installed"
+msgstr "الإصدار %s مثبت"
+
+msgid "Installed (version unknown)"
+msgstr "مثبت (الإصدار غير معروف)"
+
+msgid "Install Update"
+msgstr "تثبيت التحديث"
+
+msgid "Check for Updates"
+msgstr "التحقق من وجود تحديثات"
+
+msgid "Install"
+msgstr "تثبيت"
+
+msgid "Checking GitHub for the latest release…"
+msgstr "جارٍ البحث عن أحدث إصدار على GitHub…"
+
+msgid "You have the latest release."
+msgstr "لديك أحدث إصدار."
+
+#, javascript-format
+msgid "Version %s is available."
+msgstr "الإصدار %s متاح."
+
+msgid "Do you trust this GitHub repository?"
+msgstr "هل تثق بمستودع GitHub هذا؟"
+
+#, javascript-format
+msgid "Only install this binary if you trust <a href=\"%s\">cyrinux/push2talk</a> and its maintainers. The binary will run with your user permissions."
+msgstr "ثبّت هذا الملف التنفيذي فقط إذا كنت تثق بمستودع <a href=\"%s\">cyrinux/push2talk</a> والقائمين على صيانته. سيعمل الملف التنفيذي بصلاحيات حسابك."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Trust and Install"
+msgstr "أثق بالمستودع، ثبّت البرنامج"
+
+#, javascript-format
+msgid "Downloading version %s…"
+msgstr "جارٍ تنزيل الإصدار %s…"
+
+msgid "Turn Push2Talk on in Quick Settings to use this build."
+msgstr "فعّل Push2Talk من الإعدادات السريعة لاستخدام هذه النسخة."
+
+msgid "this distribution"
+msgstr "هذه التوزيعة"
+
+msgid "In your NixOS configuration, add “input” to your user’s extraGroups and preserve the existing groups. Then run the following command."
+msgstr "في إعدادات NixOS، أضف «input» إلى extraGroups لحسابك مع الإبقاء على المجموعات الحالية. ثم نفّذ الأمر التالي."
+
+#, javascript-format
+msgid "On %s, run this command from a root shell."
+msgstr "على %s، نفّذ هذا الأمر من طرفية بصلاحيات root."
+
+#, javascript-format
+msgid "Run this command on %s."
+msgstr "نفّذ هذا الأمر على %s."
+
+#, javascript-format
+msgid "On %s, check which group owns your keyboard device."
+msgstr "على %s، تحقّق من المجموعة المالكة لجهاز لوحة المفاتيح."
+
+msgid "Use your distribution’s user management tools to add your account to the group with read access."
+msgstr "استخدم أدوات إدارة المستخدمين في توزيعتك لإضافة حسابك إلى المجموعة التي تملك إذن القراءة."
+
+#, javascript-format
+msgid "GitHub returned HTTP %d."
+msgstr "أعاد GitHub رمز HTTP ‏%d."
+
+msgid "Could not determine the system architecture."
+msgstr "تعذّر تحديد معمارية النظام."
+
+#, javascript-format
+msgid "Upstream does not provide a Linux build for %s."
+msgstr "لا يوفّر المشروع الأصلي نسخة Linux تعمل على %s."
+
+msgid "GitHub returned an invalid release version."
+msgstr "أعاد GitHub رقم إصدار غير صالح."
+
+#, javascript-format
+msgid "Release %s has no usable build for %s."
+msgstr "لا يحتوي الإصدار %s على نسخة صالحة للاستخدام على %s."
+
+msgid "The downloaded binary size does not match the release metadata."
+msgstr "حجم الملف التنفيذي المنزّل لا يطابق البيانات الوصفية للإصدار."
+
+msgid "The downloaded binary failed SHA-256 verification."
+msgstr "فشل التحقق من بصمة SHA-256 للملف التنفيذي المنزّل."
+
+#, javascript-format
+msgid "Could not create the installation directory %s."
+msgstr "تعذّر إنشاء دليل التثبيت %s."
