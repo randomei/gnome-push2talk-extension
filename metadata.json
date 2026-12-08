@@ -3,7 +3,8 @@
   "description": "Quick settings pill to toggle push2talk background service.",
   "uuid": "push2talk@randomei.example.com",
   "shell-version": [
-    "50"
+    "50",
+    "51"
   ],
   "url": "",
   "version": 1
